@@ -1,0 +1,319 @@
+{
+  "id": "catalog-expansion-v1",
+  "books": [
+    {
+      "title": "Історія філософії",
+      "authors": [
+        "Н. Хамітов",
+        "Л. Гармаш",
+        "С. Крилова"
+      ],
+      "category": "Філософія",
+      "isbn": "978-966-373-786-7",
+      "year": 2022,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Огляд основних етапів розвитку філософської думки.",
+      "sourceUrl": "https://cul.com.ua/istoriya-filosofiyi",
+      "coverSourceUrl": "https://cul.com.ua/img/books/032088_1.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9789663737867.jpg"
+    },
+    {
+      "title": "Історія України",
+      "authors": [
+        "А. І. Мельник"
+      ],
+      "category": "Історія та культура",
+      "isbn": "978-966-364-630-5",
+      "year": 2019,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Навчальне видання з історії України.",
+      "sourceUrl": "https://cul.com.ua/istoriya-ukrayiny-021174",
+      "coverSourceUrl": "https://cul.com.ua/img/books/021174_1.jpg",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9789663646305.jpg"
+    },
+    {
+      "title": "Соціальна психологія. 2-ге видання",
+      "authors": [
+        "В. В. Москаленко"
+      ],
+      "category": "Психологія",
+      "isbn": "978-966-364-591-9",
+      "year": 2023,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Підручник про соціальну поведінку, міжособистісні відносини та групові процеси.",
+      "sourceUrl": "https://cul.com.ua/sotsialna-psykholohiya-pidruchnyk-vydannya-2-he-vypravlene-ta-dopovnene-013096",
+      "coverSourceUrl": "https://cul.com.ua/img/books/013096_1.jpg",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9789663645919.jpg"
+    },
+    {
+      "title": "Психологія особистості",
+      "authors": [
+        "В. П. Москалець"
+      ],
+      "category": "Психологія",
+      "isbn": "978-617-673-127-6",
+      "year": 2017,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Навчальне видання з психології особистості та її розвитку.",
+      "sourceUrl": "https://cul.com.ua/psykholohiya-osobystosti-moskalets-v-p-027296",
+      "coverSourceUrl": "https://cul.com.ua/img/books/027296_1.gif",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786176731276.jpg"
+    },
+    {
+      "title": "Аналітична психологія",
+      "authors": [
+        "Карл Густав Юнг"
+      ],
+      "category": "Психологія",
+      "isbn": "978-611-01-3534-4",
+      "year": 2025,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Праці Карла Густава Юнга з аналітичної психології.",
+      "sourceUrl": "https://cul.com.ua/analitychna-psykholohiya-karl-hustav-yunh-045442",
+      "coverSourceUrl": "https://cul.com.ua/img/books/045442_1.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786110135344.jpg"
+    },
+    {
+      "title": "Історія української літературної мови",
+      "authors": [
+        "Іван Огієнко"
+      ],
+      "category": "Мовознавство",
+      "isbn": "978-617-673-857-2",
+      "year": 2019,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Історичний огляд розвитку української літературної мови.",
+      "sourceUrl": "https://cul.com.ua/istoriya-ukrayinskoyi-literaturnoyi-movy-032971",
+      "coverSourceUrl": "https://cul.com.ua/img/books/032971_1.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786176738572.jpg"
+    },
+    {
+      "title": "Історія українського письменства",
+      "authors": [
+        "С. Єфремов"
+      ],
+      "category": "Історія та культура",
+      "isbn": "978-611-01-1389-2",
+      "year": 2019,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Праця з історії української літератури.",
+      "sourceUrl": "https://cul.com.ua/istoriya-ukrayinskoho-pysmenstva-033271",
+      "coverSourceUrl": "https://cul.com.ua/img/books/033271_1.jpg",
+      "totalCopies": 1,
+      "cover": "/covers/isbn-9786110113892.jpg"
+    },
+    {
+      "title": "Вища математика в прикладах і задачах. 2-ге видання",
+      "authors": [
+        "В. Ю. Клепко",
+        "В. Л. Голець"
+      ],
+      "category": "Математика",
+      "isbn": "978-966-364-928-3",
+      "year": 2017,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Посібник із вищої математики з прикладами та задачами.",
+      "sourceUrl": "https://cul.com.ua/vyshcha-matematyka-v-prykladakh-i-zadachakh-2-he-vydannya-017043",
+      "coverSourceUrl": "https://cul.com.ua/img/books/017043_1.gif",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9789663649283.jpg"
+    },
+    {
+      "title": "Вища математика для економістів",
+      "authors": [
+        "В. В. Барковський",
+        "Н. В. Барковська"
+      ],
+      "category": "Математика",
+      "isbn": "978-611-01-1008-2",
+      "year": 2017,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Математичні методи та задачі для студентів економічних спеціальностей.",
+      "sourceUrl": "https://cul.com.ua/vyshcha-matematyka-dlya-ekonomistiv-003776",
+      "coverSourceUrl": "https://cul.com.ua/img/books/003776_1.gif",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786110110082.jpg"
+    },
+    {
+      "title": "Менеджмент інвестиційної діяльності",
+      "authors": [
+        "М. П. Бутко",
+        "І. М. Бутко"
+      ],
+      "category": "Економіка",
+      "isbn": "978-617-673-737-7",
+      "year": 2018,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Навчальне видання з менеджменту інвестиційної діяльності.",
+      "sourceUrl": "https://cul.com.ua/menedzhment-investytsiinoyi-diyalnosti-032506",
+      "coverSourceUrl": "https://cul.com.ua/img/books/032506_1.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786176737377.jpg"
+    },
+    {
+      "title": "Торговельне підприємництво",
+      "authors": [
+        "І. В. Юрко"
+      ],
+      "category": "Економіка",
+      "isbn": "978-617-673-322-5",
+      "year": 2017,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Посібник з організації торговельного підприємництва.",
+      "sourceUrl": "https://cul.com.ua/torhovelne-pidpryiemnytstvo-navchalnyi-pocibnyk-029745",
+      "coverSourceUrl": "https://cul.com.ua/img/books/029745_1.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786176733225.jpg"
+    },
+    {
+      "title": "Бізнес-план: технологія розробки. 2-ге видання",
+      "authors": [
+        "І. З. Должанський",
+        "Т. О. Загорна"
+      ],
+      "category": "Економіка",
+      "isbn": "978-966-364-790-6",
+      "year": 2019,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Навчальний посібник із розробки бізнес-планів.",
+      "sourceUrl": "https://cul.com.ua/biznes-plan-tekhnolohiya-rozrobky-2-he-vydannya-018420",
+      "coverSourceUrl": "https://cul.com.ua/img/books/018420_1.gif",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9789663647906.jpg"
+    },
+    {
+      "title": "Правознавство. 3-тє видання",
+      "authors": [
+        "В. В. Молдован",
+        "Л. І. Чулінда"
+      ],
+      "category": "Право",
+      "isbn": "978-617-673-077-4",
+      "year": 2024,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Навчальне видання з основ правознавства.",
+      "sourceUrl": "https://cul.com.ua/pravoznavstvo-3-ie-vydannya-moldovan-v-v-018440",
+      "coverSourceUrl": "https://cul.com.ua/img/books/018440_1.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786176730774.jpg"
+    },
+    {
+      "title": "Філософія мови: традиція аналітичної філософії",
+      "authors": [
+        "І. А. Алексюк"
+      ],
+      "category": "Філософія",
+      "isbn": "978-611-01-2284-9",
+      "year": 2022,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Посібник із філософії мови та аналітичної традиції.",
+      "sourceUrl": "https://cul.com.ua/filosofiya-movy-tradytsiya-analitychnoyi-filosofiyi-044035",
+      "coverSourceUrl": "https://cul.com.ua/img/books/044035_1.jpg",
+      "totalCopies": 1,
+      "cover": "/covers/isbn-9786110122849.jpg"
+    },
+    {
+      "title": "Python Crash Course, 3rd Edition",
+      "authors": [
+        "Eric Matthes"
+      ],
+      "category": "Інформаційні технології",
+      "isbn": "9781718502703",
+      "year": 2023,
+      "publisher": "No Starch Press",
+      "language": "Англійська",
+      "description": "Вступ до Python з практичними проєктами та вправами.",
+      "sourceUrl": "https://nostarch.com/python-crash-course-3rd-edition",
+      "coverSourceUrl": "https://covers.openlibrary.org/b/isbn/9781718502703-L.jpg?default=false",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9781718502703.jpg"
+    },
+    {
+      "title": "Eloquent JavaScript, 4th Edition",
+      "authors": [
+        "Marijn Haverbeke"
+      ],
+      "category": "Інформаційні технології",
+      "isbn": "9781718504103",
+      "year": 2024,
+      "publisher": "No Starch Press",
+      "language": "Англійська",
+      "description": "Практичний посібник із JavaScript: від основ мови до вебпрограмування.",
+      "sourceUrl": "https://nostarch.com/eloquent-javascript-4th-edition/",
+      "coverSourceUrl": "https://eloquentjavascript.net/img/cover.jpg",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9781718504103.jpg"
+    },
+    {
+      "title": "Learning SQL, 3rd Edition",
+      "authors": [
+        "Alan Beaulieu"
+      ],
+      "category": "Інформаційні технології",
+      "isbn": "9781492057611",
+      "year": 2020,
+      "publisher": "O’Reilly Media",
+      "language": "Англійська",
+      "description": "Основи SQL, побудова запитів і робота з реляційними даними.",
+      "sourceUrl": "https://www.oreilly.com/library/view/learning-sql-3rd/9781492057604/copyright-page01.html",
+      "coverSourceUrl": "https://covers.openlibrary.org/b/isbn/9781492057611-L.jpg?default=false",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9781492057611.jpg"
+    },
+    {
+      "title": "Introduction to Algorithms, 4th Edition",
+      "authors": [
+        "Thomas H. Cormen",
+        "Charles E. Leiserson",
+        "Ronald L. Rivest",
+        "Clifford Stein"
+      ],
+      "category": "Інформаційні технології",
+      "isbn": "9780262046305",
+      "year": 2022,
+      "publisher": "The MIT Press",
+      "language": "Англійська",
+      "description": "Фундаментальний підручник із розробки та аналізу алгоритмів.",
+      "sourceUrl": "https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/",
+      "coverSourceUrl": "https://covers.openlibrary.org/b/isbn/9780262046305-L.jpg?default=false",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9780262046305.jpg"
+    },
+    {
+      "title": "Automate the Boring Stuff with Python, 3rd Edition",
+      "authors": [
+        "Al Sweigart"
+      ],
+      "category": "Інформаційні технології",
+      "isbn": "9781718503403",
+      "year": 2025,
+      "publisher": "No Starch Press",
+      "language": "Англійська",
+      "description": "Практичні способи автоматизувати повсякденні завдання за допомогою Python.",
+      "sourceUrl": "https://nostarch.com/AUTOMATE-BORING-STUFF-PYTHON-3RD-EDITION",
+      "coverSourceUrl": "https://covers.openlibrary.org/b/isbn/9781718503403-L.jpg?default=false",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9781718503403.jpg"
+    }
+  ]
+}

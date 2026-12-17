@@ -1,0 +1,31 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile,access } from 'node:fs/promises';
+import { applyCatalogPack } from '../server/lib/catalog-pack.js';
+import { getCatalog } from '../server/lib/catalog.js';
+import { createBook } from '../server/lib/inventory.js';
+
+const load=name=>readFile(new URL('../server/data/'+name,import.meta.url),'utf8').then(JSON.parse);
+test('Оновлення каталогу зберігає існуючі дані, уникає дублікатів і запускається лише раз',async()=>{
+  const data=await load('library.json');
+  const pack=await load('catalog-expansion.json');
+  data.users.push({id:2,role:'reader',fullName:'Тестовий читач'});
+  data.reservations.push({id:1,userId:2,copyId:5,status:'pending'});
+  const first=pack.books[0];
+  const manual=createBook(data,{...first,authorText:first.authors.join('; '),totalCopies:1});
+  data.books[0].description='Локальна зміна бібліотекаря';
+  const snapshot=structuredClone(data);
+  const result=applyCatalogPack(data,pack);
+  assert.equal(result.added,pack.books.length-1);assert.equal(result.skipped,1);
+  assert.equal(data.books.length,6+pack.books.length);
+  assert.equal(data.books.find(book=>book.id===manual.id).cover,'');
+  assert.equal(data.books[0].description,'Локальна зміна бібліотекаря');
+  for(const key of ['users','reservations','loans'])assert.deepEqual(data[key],snapshot[key]);
+  assert.equal(getCatalog(data).find(book=>book.id===3).availableCopies,0);
+  for(const key of ['books','authors','categories','copies'])assert.equal(new Set(data[key].map(x=>x.id)).size,data[key].length);
+  assert.equal(new Set(data.copies.map(copy=>copy.inventoryNumber)).size,data.copies.length);
+  for(const entry of pack.books)await access(new URL('../client/public'+entry.cover,import.meta.url));
+  const before=structuredClone(data);
+  assert.equal(applyCatalogPack(data,pack).alreadyApplied,true);
+  assert.deepEqual(data,before);
+});

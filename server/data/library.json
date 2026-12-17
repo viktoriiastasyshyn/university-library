@@ -1,0 +1,252 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "fullName": "Бібліотекар",
+      "email": "librarian@library.test",
+      "passwordHash": "scrypt:55dcdf29ccb4619f477b0a09fe50ce8e:48105e4ac39ec89f63e77e237db3936c4ac896ab33ae9c9b49df25f8798168cb71f3f4f0d9589a8feea0581c99c3b5655b8fa72c5f6f185d3cc4983b1f13f8a5",
+      "role": "librarian",
+      "createdAt": "2026-12-17T00:00:00.000Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Інформаційні технології"
+    },
+    {
+      "id": 2,
+      "name": "Психологія"
+    },
+    {
+      "id": 3,
+      "name": "Економіка"
+    },
+    {
+      "id": 4,
+      "name": "Історія та культура"
+    },
+    {
+      "id": 5,
+      "name": "Математика"
+    }
+  ],
+  "authors": [
+    {
+      "id": 1,
+      "fullName": "Jon Duckett"
+    },
+    {
+      "id": 2,
+      "fullName": "Ж. М. Новікова"
+    },
+    {
+      "id": 3,
+      "fullName": "О. С. Іванілов"
+    },
+    {
+      "id": 4,
+      "fullName": "І. Я. Хома"
+    },
+    {
+      "id": 5,
+      "fullName": "А. О. Сова"
+    },
+    {
+      "id": 6,
+      "fullName": "Ж. В. Мина"
+    },
+    {
+      "id": 7,
+      "fullName": "В. Г. Кривуца"
+    },
+    {
+      "id": 8,
+      "fullName": "В. В. Барковський"
+    },
+    {
+      "id": 9,
+      "fullName": "Н. В. Барковська"
+    },
+    {
+      "id": 10,
+      "fullName": "Robert C. Martin"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "HTML and CSS: Design and Build Websites",
+      "categoryId": 1,
+      "isbn": "978-1-118-00818-8",
+      "year": 2011,
+      "publisher": "Wiley",
+      "language": "Англійська",
+      "description": "Ілюстрований посібник з HTML та CSS для створення і стилізації вебсторінок.",
+      "sourceUrl": "https://www.wiley.com/en-us/html-and-css-design-and-build-websites-p-9781118008188",
+      "coverSourceUrl": "https://covers.openlibrary.org/b/isbn/9781118008188-L.jpg",
+      "cover": "/covers/book-1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Загальна психологія (психічні процеси)",
+      "categoryId": 2,
+      "isbn": "978-966-941-891-3",
+      "year": 2023,
+      "publisher": "Видавництво Львівської політехніки",
+      "language": "Українська",
+      "description": "Навчальний посібник з пізнавальних, емоційних і вольових процесів із практичними завданнями для студентів-психологів.",
+      "sourceUrl": "https://vlp.com.ua/node/20905",
+      "coverSourceUrl": "https://profbook.com.ua/image/cache/catalog/books/zagalna-psychologia-processy-600x667.jpg",
+      "cover": "/covers/book-2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Економіка підприємства",
+      "categoryId": 3,
+      "isbn": "978-611-01-0217-9",
+      "year": 2019,
+      "publisher": "Центр учбової літератури",
+      "language": "Українська",
+      "description": "Підручник з теорії та практики економічної діяльності підприємств. Друге видання.",
+      "sourceUrl": "https://cul.com.ua/ekonomika-pidpryiemstva-2-he-vydannya-ivanilov-o-s-021761",
+      "coverSourceUrl": "https://cul.com.ua/img/books/021761_1.gif",
+      "cover": "/covers/book-3.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Історія української культури",
+      "categoryId": 4,
+      "isbn": "978-617-607-356-7",
+      "year": 2013,
+      "publisher": "Видавництво Львівської політехніки",
+      "language": "Українська",
+      "description": "Навчальний посібник про розвиток української культури, її історичні етапи та визначні культурні здобутки. Друге, доповнене видання.",
+      "sourceUrl": "https://vlp.com.ua/node/10086",
+      "coverSourceUrl": "https://i0.wp.com/photo-lviv.in.ua/wp-content/uploads/2021/04/010.jpg?ssl=1",
+      "cover": "/covers/book-4.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Вища математика: практикум",
+      "categoryId": 5,
+      "isbn": "978-611-01-3027-1",
+      "year": 2023,
+      "publisher": "Центр учбової літератури",
+      "language": "Українська",
+      "description": "Практикум із вищої математики з теоретичними поясненнями, розв’язаними прикладами і завданнями для самостійної роботи. Друге видання.",
+      "sourceUrl": "https://cul.com.ua/vyshcha-matematyka-praktykum-2-he-vydannya-006924",
+      "coverSourceUrl": "https://cul.com.ua/img/books/006924_1.jpg",
+      "cover": "/covers/book-5.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+      "categoryId": 1,
+      "isbn": "978-0-13-235088-4",
+      "year": 2008,
+      "publisher": "Pearson (Prentice Hall)",
+      "language": "Англійська",
+      "description": "Практичний посібник з написання зрозумілого, підтримуваного програмного коду та рефакторингу.",
+      "sourceUrl": "https://www.pearson.com/en-us/subject-catalog/p/clean-code-a-handbook-of-agile-software-craftsmanship/P200000009044/9780132350884",
+      "coverSourceUrl": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg",
+      "cover": "/covers/book-6.jpg"
+    }
+  ],
+  "bookAuthors": [
+    {
+      "bookId": 1,
+      "authorId": 1
+    },
+    {
+      "bookId": 2,
+      "authorId": 2
+    },
+    {
+      "bookId": 3,
+      "authorId": 3
+    },
+    {
+      "bookId": 4,
+      "authorId": 4
+    },
+    {
+      "bookId": 4,
+      "authorId": 5
+    },
+    {
+      "bookId": 4,
+      "authorId": 6
+    },
+    {
+      "bookId": 5,
+      "authorId": 7
+    },
+    {
+      "bookId": 5,
+      "authorId": 8
+    },
+    {
+      "bookId": 5,
+      "authorId": 9
+    },
+    {
+      "bookId": 6,
+      "authorId": 10
+    }
+  ],
+  "copies": [
+    {
+      "id": 1,
+      "bookId": 1,
+      "inventoryNumber": "LIB-0001"
+    },
+    {
+      "id": 2,
+      "bookId": 1,
+      "inventoryNumber": "LIB-0002"
+    },
+    {
+      "id": 3,
+      "bookId": 2,
+      "inventoryNumber": "LIB-0003"
+    },
+    {
+      "id": 4,
+      "bookId": 2,
+      "inventoryNumber": "LIB-0004"
+    },
+    {
+      "id": 5,
+      "bookId": 3,
+      "inventoryNumber": "LIB-0005"
+    },
+    {
+      "id": 6,
+      "bookId": 4,
+      "inventoryNumber": "LIB-0006"
+    },
+    {
+      "id": 7,
+      "bookId": 5,
+      "inventoryNumber": "LIB-0007"
+    },
+    {
+      "id": 8,
+      "bookId": 5,
+      "inventoryNumber": "LIB-0008"
+    },
+    {
+      "id": 9,
+      "bookId": 6,
+      "inventoryNumber": "LIB-0009"
+    },
+    {
+      "id": 10,
+      "bookId": 6,
+      "inventoryNumber": "LIB-0010"
+    }
+  ],
+  "reservations": [],
+  "loans": []
+}

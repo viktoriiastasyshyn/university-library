@@ -1,0 +1,284 @@
+{
+  "id": "catalog-expansion-v2",
+  "books": [
+    {
+      "title": "Педагогіка гри",
+      "authors": [
+        "Н. П. Пихтіна"
+      ],
+      "category": "Педагогіка",
+      "isbn": "978-966-373-868-0",
+      "year": 2023,
+      "publisher": "КНТ",
+      "language": "Українська",
+      "description": "Навчальний посібник з педагогічної гри та організації навчальної діяльності.",
+      "sourceUrl": "https://cul.com.ua/pedahohika-hry-033149",
+      "coverSourceUrl": "https://cul.com.ua/img/books/033149_1.jpg",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9789663738680.jpg"
+    },
+    {
+      "title": "Англійська мова з основ міжнародної економіки",
+      "authors": [
+        "Н. Ковалик"
+      ],
+      "category": "Мовознавство",
+      "isbn": "978-617-673-297-6",
+      "year": 2017,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Навчальний посібник з англійської мови для економічних спеціальностей.",
+      "sourceUrl": "https://cul.com.ua/anhliiska-mova-z-osnov-mizhnarodnoyi-ekonomiky-029666",
+      "coverSourceUrl": "https://cul.com.ua/img/books/029666_1.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786176732976.jpg"
+    },
+    {
+      "title": "Політологія. Для підготовки до іспитів",
+      "authors": [
+        "І. В. Тетарчук"
+      ],
+      "category": "Політологія",
+      "isbn": "978-611-01-0535-4",
+      "year": 2023,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Навчальне видання для підготовки з політології.",
+      "sourceUrl": "https://cul.com.ua/politolohiya-dlya-pidhotovky-do-ispytiv-028488",
+      "coverSourceUrl": "https://cul.com.ua/img/books/028488_1.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786110105354.jpg"
+    },
+    {
+      "title": "Готельно-ресторанний бізнес: менеджмент. 3-є видання",
+      "authors": [
+        "Л. І. Нечаюк",
+        "Н. О. Нечаюк"
+      ],
+      "category": "Економіка",
+      "isbn": "978-611-01-1012-9",
+      "year": 2017,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Навчальне видання з менеджменту готельно-ресторанного бізнесу.",
+      "sourceUrl": "https://cul.com.ua/hotelno-restorannyi-biznes-menedzhment-3-ie-vydannya-008908",
+      "coverSourceUrl": "https://cul.com.ua/img/books/008908_1.gif",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9786110110129.jpg"
+    },
+    {
+      "title": "Конституційне право України",
+      "authors": [
+        "С. О. Халюк",
+        "К. Я. Сьох",
+        "А. О. Осауленко",
+        "В. С. Лук’янець-Шахова",
+        "В. О. Демиденко",
+        "О. В. Славна",
+        "Г. В. Тригубенко",
+        "Л. В. Чеханюк"
+      ],
+      "category": "Право",
+      "isbn": "978-617-8783-29-7",
+      "year": 2026,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Підручник з конституційного права України.",
+      "sourceUrl": "https://cul.com.ua/konstytutsiine-pravo-ukrayiny-2026",
+      "coverSourceUrl": "https://cul.com.ua/img/books/book_045805_1_1nmq.jpg",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9786178783297.jpg"
+    },
+    {
+      "title": "Логіка і риторика: ретроспектива взаємозв'язку",
+      "authors": [
+        "Н. А. Колотілова"
+      ],
+      "category": "Філософія",
+      "isbn": "978-617-673-851-0",
+      "year": 2020,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Праця про зв’язок логіки та риторики в історії філософії.",
+      "sourceUrl": "https://cul.com.ua/lohika-i-rytoryka-retrospektyva-vzaiemozv-yazku-033250",
+      "coverSourceUrl": "https://cul.com.ua/img/books/033250_1.gif",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786176738510.jpg"
+    },
+    {
+      "title": "Корпоративна етика в медицині",
+      "authors": [
+        "Ю. В. Давидова"
+      ],
+      "category": "Медицина",
+      "isbn": "978-617-9016-07-3",
+      "year": 2026,
+      "publisher": "Видавничий дім «Центр української літератури»",
+      "language": "Українська",
+      "description": "Навчальне видання з професійної та корпоративної етики у сфері медицини.",
+      "sourceUrl": "https://cul.com.ua/korporatyvna-etyka-v-medytsyni",
+      "coverSourceUrl": "https://cul.com.ua/img/books/book_046001_1_mnvt.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786179016073.jpg"
+    },
+    {
+      "title": "Національні варіанти німецької мови",
+      "authors": [
+        "О. М. Білоус",
+        "І. В. Пянковська"
+      ],
+      "category": "Мовознавство",
+      "isbn": "978-617-673-848-0",
+      "year": 2026,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Видання про національні варіанти та особливості німецької мови.",
+      "sourceUrl": "https://cul.com.ua/natsionalni-varianty-nimetskoyi-movy",
+      "coverSourceUrl": "https://cul.com.ua/img/books/book_045958_1_pax6.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786176738480.jpg"
+    },
+    {
+      "title": "Організація і методика аудиту: від теорії до практики",
+      "authors": [
+        "Н. А. Іванова",
+        "Л. І. Крачок",
+        "Г. Ю. Аніщенко",
+        "Т. Є. Кучеренко",
+        "О. І. Крочак",
+        "О. М. Матрос",
+        "С. О. Михайловина",
+        "Л. Ю. Мельник",
+        "Н. В. Оляднічук",
+        "О. М. Поліщук",
+        "О. Д. Підлубна",
+        "Ю. А. Цимбалюк",
+        "О. П. Ратушна"
+      ],
+      "category": "Економіка",
+      "isbn": "978-617-8783-68-6",
+      "year": 2026,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Видання з організації та методики аудиту.",
+      "sourceUrl": "https://cul.com.ua/orhanizatsiya-i-metodyka-audytu-vid-teoriyi-do-praktyky",
+      "coverSourceUrl": "https://cul.com.ua/img/books/book_045859_1_1ap1.jpg",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9786178783686.jpg"
+    },
+    {
+      "title": "DEI в HR-менеджменті: навчальний посібник",
+      "authors": [
+        "Г. М. Юрченко"
+      ],
+      "category": "Економіка",
+      "isbn": "978-617-8783-63-1",
+      "year": 2026,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Посібник із різноманітності, рівності та інклюзивності в управлінні персоналом.",
+      "sourceUrl": "https://cul.com.ua/dei-v-hr-menedzhmenti-navchalnyi-posibnyk",
+      "coverSourceUrl": "https://cul.com.ua/img/books/book_045846_1_vxkt.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786178783631.jpg"
+    },
+    {
+      "title": "Цифровізація в HR-менеджменті: практикум",
+      "authors": [
+        "Г. М. Юрченко",
+        "О. В. Федорчак"
+      ],
+      "category": "Економіка",
+      "isbn": "978-617-8783-64-8",
+      "year": 2026,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Практикум із цифрових технологій в управлінні персоналом.",
+      "sourceUrl": "https://cul.com.ua/tsyfrovizatsiya-v-hr-menedzhmenti-praktykum",
+      "coverSourceUrl": "https://cul.com.ua/img/books/book_045845_1_jjf8.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786178783648.jpg"
+    },
+    {
+      "title": "Технологія оброблення швейних виробів: 4-тє видання",
+      "authors": [
+        "О. В. Єжова",
+        "О. В. Абрамова"
+      ],
+      "category": "Інженерія",
+      "isbn": "978-617-8783-31-0",
+      "year": 2026,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Навчальне видання з технологічної обробки швейних виробів.",
+      "sourceUrl": "https://cul.com.ua/tekhnolohiya-obroblennya-shveinykh-vyrobiv-4-tie-vydannya",
+      "coverSourceUrl": "https://cul.com.ua/img/books/book_045827_1_h7ez.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786178783310.jpg"
+    },
+    {
+      "title": "Конструювання одягу. Курс лекцій. 4-тє видання, доповнене",
+      "authors": [
+        "О. В. Єжова"
+      ],
+      "category": "Інженерія",
+      "isbn": "978-617-8783-43-3",
+      "year": 2026,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Курс лекцій з конструювання одягу.",
+      "sourceUrl": "https://cul.com.ua/konstruyuvannya-odyahu-kurs-lektsii-4-tie-vydannya-dopovnene",
+      "coverSourceUrl": "https://cul.com.ua/img/books/book_045826_1_fnmb.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786178783433.jpg"
+    },
+    {
+      "title": "Карл Густав Юнг і послідовники. Людина та її символи",
+      "authors": [
+        "К. Г. Юнг"
+      ],
+      "category": "Психологія",
+      "isbn": "978-611-01-3626-6",
+      "year": 2025,
+      "publisher": "Видавничий дім \"СКІФ\"",
+      "language": "Українська",
+      "description": "Видання про психологічне значення символів та аналітичну психологію.",
+      "sourceUrl": "https://cul.com.ua/karl-hustav-yunh-i-poslidovnyky-lyudyna-ta-yiyi-symvoly",
+      "coverSourceUrl": "https://cul.com.ua/img/books/book_045747_1_dtsh.jpg",
+      "totalCopies": 3,
+      "cover": "/covers/isbn-9786110136266.jpg"
+    },
+    {
+      "title": "Конституційне право України. Для підготовки до іспитів",
+      "authors": [
+        "І. В. Тетарчук"
+      ],
+      "category": "Право",
+      "isbn": "978-611-01-2434-8",
+      "year": 2022,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Посібник для підготовки до іспитів з конституційного права.",
+      "sourceUrl": "https://cul.com.ua/konstytutsiine-pravo-ukrayiny-dlya-pidhotovky-do-ispytiv-028077",
+      "coverSourceUrl": "https://cul.com.ua/img/books/028077_1.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786110124348.jpg"
+    },
+    {
+      "title": "Про старі часи на Україні. Коротка історія України",
+      "authors": [
+        "М. Грушевський"
+      ],
+      "category": "Історія та культура",
+      "isbn": "978-617-8788-20-9",
+      "year": 2026,
+      "publisher": "Видавничий дім \"ЦУЛ\"",
+      "language": "Українська",
+      "description": "Історична праця про минуле України.",
+      "sourceUrl": "https://cul.com.ua/pro-stari-chasy-na-ukrayini-korotka-istoriya-ukrayiny",
+      "coverSourceUrl": "https://cul.com.ua/img/books/book_045942_1_wsdj.jpg",
+      "totalCopies": 2,
+      "cover": "/covers/isbn-9786178788209.jpg"
+    }
+  ]
+}
