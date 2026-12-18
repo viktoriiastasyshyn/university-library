@@ -26,6 +26,6 @@ export default function Layout() {
       {(error||logoutError)&&<div className="container"><p className="notice error" role="alert">{error||logoutError}</p></div>}
     </header>
     <main><Outlet/></main>
-    <footer className="site-footer"><div className="container d-flex flex-wrap gap-2 justify-content-between"><span>Університетська бібліотека</span><span>Демонстраційна система · Курсова робота</span></div></footer>
+    <footer className="site-footer"><div className="container d-flex flex-wrap gap-2 justify-content-between"><span>Університетська бібліотека</span></div></footer>
   </>;
 }
